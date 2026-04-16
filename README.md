@@ -4,9 +4,10 @@
 
 https://danirod12.github.io/ptech-lab-2/
 
-## Graph
+## Graphs
 
 ![search_time_comparison.png](search_time_comparison.png)
+![collisions.png](collisions.png)
 
 ## Source code GitHub
 
