@@ -1,0 +1,28 @@
+# Data files
+data/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Build directory (если ты собираешь в отдельной папке build/)
+build/
+out/
+bin/
+Debug/
+Release/
+
+# Temp files
+*.o
+*.obj
+*.exe
+*.out
+
+# Python cache
+__pycache__/
+*.pyc
+.venv
+
+.idea/
