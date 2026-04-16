@@ -28,7 +28,7 @@ int main() {
         return hash;
     };
 
-    std::string search_example = "Иванов Иван Иванович";
+    std::string search_example = "Иванов Иван3 Иванович";
     for (const int n : sizes) {
         std::string input_file = "./data/data_" + std::to_string(n) + ".csv";
         std::vector<Taxpayer> original = readData(input_file);
